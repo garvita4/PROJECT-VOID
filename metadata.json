@@ -1,0 +1,7 @@
+{
+  "name": "PROJECT VOID: AI-Powered Multi-Layer Scam Defense",
+  "description": "A comprehensive 4-layer security application designed to detect phishing, fee-first scams, credential theft, and visual forgeries using advanced AI analysis and real-time behavioral monitoring.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
