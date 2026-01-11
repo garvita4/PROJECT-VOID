@@ -1,20 +1,17 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# PROJECT VOID 
+This repository is for hackathon submission reference and documentation. 
 
-# Run and deploy your AI Studio app
+## Live MVP link
+ open the working prototype here:
+ https://ai.studio/apps/drive/1K12EhnRbxH7sBYARQeCvqZ6gQ94njk5R
+ 
+## How to use 
+1. Open the MVP link above in a browser
+2. Enter the required input
+3. Click **initiate sentinel scan**
+4. View the AI-agented analysis and explanation
 
-This contains everything you need to run your app locally.
+## Google technology used
+ - Google Gemini
+ - Google AI Studio 
 
-View your app in AI Studio: https://ai.studio/apps/drive/1K12EhnRbxH7sBYARQeCvqZ6gQ94njk5R
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
