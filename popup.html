@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Project VOID</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">
+        <div class="logo-icon">V</div>
+        <h1>PROJECT VOID</h1>
+      </div>
+      <p class="tagline">AI-Powered Deep Security Analysis</p>
+    </div>
+
+    <div class="url-section">
+      <label>ANALYZING:</label>
+      <p id="site" class="url-text">Loading...</p>
+    </div>
+
+    <div id="trustScoreBadge" class="trust-badge hidden">
+      <div class="score-circle">
+        <span id="trustScoreValue">--</span>
+        <span class="score-label">/100</span>
+      </div>
+      <p class="score-text">Trust Score</p>
+    </div>
+
+    <button id="checkBtn" class="check-button">
+      Deep Analysis
+    </button>
+
+    <div id="resultContainer" class="result-container hidden">
+      <div id="riskBadge" class="risk-badge"></div>
+      <div id="result" class="result-content"></div>
+      <div class="footer-info">
+        <p>Powered by Gemini AI • Privacy-First Deep Analysis</p>
+      </div>
+    </div>
+
+    <div id="loadingSpinner" class="loading hidden">
+      <div class="spinner"></div>
+      <p>Performing deep analysis...</p>
+    </div>
+  </div>
+</body>
+<script src="popup.js"></script>
+</html>
